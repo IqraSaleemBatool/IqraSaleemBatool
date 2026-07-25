@@ -53,12 +53,6 @@ I'm a Computer Science undergraduate at **Pakistan Institute of Engineering and 
 
 ---
 
-##  Contribution Graph
-
-[![Iqra's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=IqraSaleemBatool&theme=tokyo-night)](https://github.com/IqraSaleemBatool)
-
----
-
 ##  Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Iqra_Batool-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/iqra-batool-6805a8366/)
