@@ -1,73 +1,65 @@
-#  Hi, I'm Iqra Batool
 
-**BS Computer Science Student | Data Science Enthusiast**
+# Hi there , I'm Iqra Batool
+
+### Computer Science Student | Aspiring Data Scientist | Machine Learning Enthusiast
+
+I'm a Computer Science undergraduate at **Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad** with a passion for **Data Science, Machine Learning, and Data Analytics**. I enjoy transforming data into meaningful insights and building intelligent solutions using Python and SQL.
 
 ---
 
 ##  About Me
 
-I'm a 6th-semester Computer Science student at the Pakistan Institute of Engineering and Applied Sciences (PIEAS) with a strong passion for Data Science and data analysis. I love cleaning, analyzing, and visualizing structured data to uncover meaningful insights.
-
--  **Education:** BS Computer Science @ PIEAS, Islamabad (Graduation: 2027)
--  **Core Concepts:** OOP, DSA, DBMS, Computer Networking
--  **Contact:** batoolsaleem1111@gmail.com
--  **LinkedIn:** [linkedin.com/in/iqra-batool6805a8104](https://linkedin.com/in/iqra-batool6805a8104)
-
----
-
-##  Technical Skills
-
-| Category | Skills |
-|----------|--------|
-| **Languages** | Python, SQL, C++, JavaScript |
-| **Data Science & Libraries** | Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Data Analysis, Data Visualization |
-| **Tools** | Git, GitHub, VS Code, Visual Studio, Google Colab, Jupyter Notebook, Microsoft SQL Server Management Studio |
-| **Web Development** | HTML, CSS |
+-  BS Computer Science (Graduation: 2027)
+-  Islamabad, Pakistan
+-  Currently learning **Machine Learning,  Data Analytics**
+-  Former **Data Science Intern** at **DevelopersHub Corporation**
+-  Interested in Data Science, AI, Machine Learning & Data Visualization
+-  **Email:** batoolsaleem1111@gmail.com
 
 ---
 
-##  Experience
+##  Tech Stack
 
-**Data Science Intern (Remote)** @ DevelopersHub Corporation
-- Worked on data science tasks including classification, regression, and data analysis.
-- Cleaned and preprocessed data using Python.
-- Built and evaluated machine learning models using Scikit-learn.
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
----
+### Data Science
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-##  Featured Projects
-
-| Project | Stack | Description |
-|---------|-------|-------------|
-| **Student Study Hours Prediction** | Python, Scikit-learn | Built a Linear Regression model to predict student study hours with ~85% prediction accuracy. |
-| **Credit Risk Prediction** | Python, Scikit-learn | Built a Logistic Regression model to predict loan default risk, handled missing values, and evaluated using accuracy and confusion matrix. |
-| **Customer Segmentation (K-Means)** | Python, Scikit-learn | Applied K-Means clustering to segment customers based on behavior with EDA and feature selection. |
-| **Food Delivery System** | TSQL | Designed a relational database for managing orders and customers, implementing JOINs, aggregations, and normalization. |
-| **Abaya Selling Store** | ASP.NET, HTML, CSS, JavaScript | Developed a web application with product listing, user interaction, and backend database integration. |
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver)
 
 ---
 
 ##  GitHub Stats
 
-![Iqra's GitHub stats](https://github-readme-stats.vercel.app/api?username=IqraSaleemBatool&show_icons=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IqraSaleemBatool&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=IqraSaleemBatool&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=IqraSaleemBatool&theme=tokyonight&hide_border=true)
 
----
-
-##  Certificates
-
-- **HP AI for Beginners** (HP Life)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=IqraSaleemBatool&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-##  Soft Skills
+##  Connect with Me
 
-- Problem Solving
-- Teamwork
-- Communication
-- Analytical Thinking
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Iqra_Batool-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/iqra-batool-6805a8366/)
 
+[![GitHub](https://img.shields.io/badge/GitHub-IqraSaleemBatool-181717?style=for-the-badge&logo=github)](https://github.com/IqraSaleemBatool/IqraSaleemBatool)
 
+---
 
-
+ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+```
